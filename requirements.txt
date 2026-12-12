@@ -1,0 +1,8 @@
+torch
+diffusers
+transformers
+accelerate
+peft
+scikit-image
+numpy
+Pillow
